@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.jay113355.commandsuggestionsfix.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "MixinCommandContextBuilder",
+    "MixinCommandDispatcher",
+    "MixinSuggestionContext"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

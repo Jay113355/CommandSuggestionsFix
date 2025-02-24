@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "environment": "server",
+  "mixins": [
+    "commandsuggestionsfix.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}"
+  }
+}
